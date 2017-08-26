@@ -4,6 +4,7 @@ This REST API will take the image uuid as the input and returns a JSON with pred
 * VGG16
 * VGG19
 * ResNet50
+
 Moreover we include Google Cloud Vision API for this module. This has a huge amount of performance improvement. The image annotation results will return within 3 seconds. If the investigation organisation prefers to use Google Cloud Vision API then they should be able to change configs for this.
 
 Following is an example for API usage.
